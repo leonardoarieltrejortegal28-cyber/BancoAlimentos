@@ -34,3 +34,7 @@ base_de_datos/*
 
 !base_datos/
 !base_datos/BancoAlimentos_Entrega_20261209.bak
+
+# Respaldos SQL locales
+*.bak
+*.trn
