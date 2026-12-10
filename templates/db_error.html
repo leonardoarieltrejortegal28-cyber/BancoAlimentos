@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block bodyclass %}login-page{% endblock %}{% block content %}<section class="login-card"><h1>Conexión no disponible</h1><p>{{ message }}</p><p>Comprueba que SQL Server esté iniciado y revisa la configuración local.</p><a class="button" href="{{ url_for('home') }}">Reintentar</a></section>{% endblock %}

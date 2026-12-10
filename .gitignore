@@ -1,0 +1,36 @@
+
+# Ignorar todo inicialmente
+*
+
+# Conservar Git
+!.gitignore
+
+# Código necesario de la página
+!app.py
+!db.py
+!sql_store.py
+!store.py
+!business_rules.py
+!requirements.txt
+
+# Interfaz de la página
+!templates/
+!templates/**
+!static/
+!static/**
+
+
+# Base de datos original
+!base_de_datos/
+base_de_datos/*
+!base_de_datos/BancoAlimentos_Entrega_20261209.bak
+
+
+
+!templates/
+!templates/**
+!static/
+!static/**
+
+!base_datos/
+!base_datos/BancoAlimentos_Entrega_20261209.bak
